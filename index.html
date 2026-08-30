@@ -4,7 +4,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="css/style.css">
     <title>Api Quiz Game</title>
 </head>
 
@@ -34,6 +34,12 @@
             <button id="start-btn">Start Game</button>
         </div>
         <div id="quiz" style="display: none;">
+            <div id="timer-container" class="timer-container">
+                <div id="timer-badge" class="timer-badge" role="timer" aria-live="polite">
+                    <span class="timer-icon">&#9201;</span>
+                    <span id="timer-display" class="timer-text">00:30</span>
+                </div>
+            </div>
             <div id="progress"></div>
             <div id="currentScore"></div>
             <div id="highScore"></div>
@@ -43,7 +49,7 @@
         </div>
     </div>
 
-    <script src="script.js"></script>
+    <script type="module" src="js/main.js"></script>
 </body>
 
 </html>

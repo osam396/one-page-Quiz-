@@ -1,0 +1,182 @@
+@import url("https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap");
+button, .answer-btn, #start-btn {
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.15);
+}
+button:hover, .answer-btn:hover, #start-btn:hover {
+  transform: scale(1.05);
+}
+
+body, html {
+  height: 100%;
+  margin: 0;
+  font-family: "Poppins", sans-serif;
+  background: linear-gradient(#1c1917 50%, #ffb92a 50%);
+  color: #333;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+}
+
+#quiz-container {
+  width: 420px;
+  background-color: #fff;
+  padding: 40px;
+  margin: 20px;
+  border-radius: 20px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.2);
+}
+
+#game-setup div {
+  margin: 10px 0;
+}
+#game-setup label {
+  display: block;
+  margin-bottom: 5px;
+  font-weight: bold;
+  color: #000;
+}
+
+#category, #amount, #difficulty {
+  width: 100%;
+  padding: 10px;
+  margin-bottom: 10px;
+  box-sizing: border-box;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  font-size: 1em;
+  background-color: #fff;
+  color: #333;
+}
+
+#start-btn {
+  width: 100%;
+  margin-top: 20px;
+  padding: 12px 25px;
+  background-color: #1c1917;
+  font-size: 1em;
+  transition: background-color 0.3s ease, transform 0.1s ease;
+}
+#start-btn:hover {
+  background-color: #15aabf;
+}
+
+.answer-btn {
+  width: calc(100% - 20px);
+  padding: 10px 20px;
+  margin-bottom: 12px;
+  background-color: #1c1917;
+  font-size: 0.9em;
+  transition: transform 0.1s ease;
+}
+.answer-btn:disabled, .answer-btn.correct, .answer-btn.incorrect {
+  cursor: default;
+  transform: none;
+}
+
+button {
+  padding: 12px 15px;
+  background-color: #ff5722;
+  font-size: 1.1em;
+  transition: background-color 0.3s ease, transform 0.1s ease;
+}
+button:hover {
+  background-color: #e64a19;
+}
+
+#progress, #currentScore, #highScore {
+  margin-bottom: 10px;
+  font-size: 1em;
+  font-weight: bold;
+  color: #444;
+}
+
+.timer-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-bottom: 15px;
+}
+
+.timer-badge {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding: 8px 20px;
+  background-color: #f3f4f6;
+  color: #1c1917;
+  border: 2px solid #e5e7eb;
+  border-radius: 50px;
+  font-weight: 700;
+  font-size: 1.1em;
+  letter-spacing: 0.5px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.08);
+  transition: all 0.3s ease;
+  user-select: none;
+}
+.timer-badge .timer-icon {
+  font-size: 1.2em;
+  line-height: 1;
+}
+.timer-badge .timer-text {
+  min-width: 50px;
+  font-variant-numeric: tabular-nums;
+}
+.timer-badge.warning {
+  background-color: #fffbeb;
+  border-color: #f59e0b;
+  color: #d97706;
+  animation: timer-pulse 1s infinite alternate ease-in-out;
+}
+.timer-badge.danger {
+  background-color: #fef2f2;
+  border-color: #ef4444;
+  color: #dc2626;
+  animation: timer-danger-pulse 0.5s infinite alternate ease-in-out;
+}
+
+@keyframes timer-pulse {
+  from {
+    transform: scale(1);
+  }
+  to {
+    transform: scale(1.05);
+    box-shadow: 0 0 10px rgba(245, 158, 11, 0.4);
+  }
+}
+@keyframes timer-danger-pulse {
+  from {
+    transform: scale(1);
+  }
+  to {
+    transform: scale(1.08);
+    box-shadow: 0 0 14px rgba(239, 68, 68, 0.6);
+  }
+}
+#question, #result {
+  font-size: 1em;
+  color: #5a5a5a;
+}
+
+#question {
+  margin: 20px 0;
+}
+
+#result {
+  margin-top: 20px;
+}
+
+.correct {
+  background-color: #4caf50 !important;
+}
+
+.incorrect {
+  background-color: #f44336 !important;
+}
+
+/*# sourceMappingURL=style.css.map */
